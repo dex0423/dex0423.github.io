@@ -52,7 +52,9 @@
   function displayDate(timestamp) {
     const date = new Date(timestamp);
     if (Number.isNaN(date.valueOf())) return '';
-    return new Intl.DateTimeFormat('zh-CN', { month: 'numeric', day: 'numeric' }).format(date);
+    const month = String(date.getMonth() + 1).padStart(2, '0');
+    const day = String(date.getDate()).padStart(2, '0');
+    return `${date.getFullYear()}.${month}.${day}`;
   }
 
   function makePlanet(note) {
@@ -67,15 +69,15 @@
     const button = document.createElement('button');
     button.className = 'planet';
     button.type = 'button';
-    button.setAttribute('aria-label', `打开星球笔记：${note.text.slice(0, 80)}`);
+    button.setAttribute('aria-label', `打开星球笔记：${note.text.slice(0, 80)}，创建于 ${displayDate(note.createdAt)}`);
     const text = document.createElement('span');
     text.className = 'planet-text';
     text.textContent = note.text;
     const date = document.createElement('span');
     date.className = 'planet-date';
-    date.textContent = displayDate(note.createdAt);
-    button.append(text, date);
-    orbit.append(button);
+    date.textContent = `创建于 ${displayDate(note.createdAt)}`;
+    button.append(text);
+    orbit.append(button, date);
     anchor.append(orbit);
     attachPlanetGesture(anchor, button, note);
     return anchor;

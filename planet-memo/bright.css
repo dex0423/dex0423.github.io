@@ -19,7 +19,7 @@ body{background:linear-gradient(130deg,#fff2fa,#ecf8ff 48%,#f4edff)}
 .planet:before{background:radial-gradient(ellipse at 26% 20%,#ffffffb8,transparent 30%),radial-gradient(ellipse at 77% 73%,#7792c42a,transparent 45%)}
 .planet:after{background:#ffffff52}
 .planet-text{text-shadow:0 1px 5px #ffffffa9}
-.planet-date{color:#4f6085;opacity:.82}
+.planet-orbit>.planet-date{position:absolute;top:calc(100% + 3px);left:0;right:0;z-index:1;margin:0;color:#737b8a;opacity:1;font-size:11px;font-weight:500;line-height:1.3;letter-spacing:.02em;text-align:center;white-space:nowrap;pointer-events:none;text-shadow:0 1px 2px #fff}
 .planet-anchor[data-color="violet"]{--planet-gradient:radial-gradient(circle at 29% 22%,#fff8ff,#e6d9ff 29%,#c4b6f2 67%,#a4a7db);--planet-glow:#bdb1eb78}
 .planet-anchor[data-color="blue"]{--planet-gradient:radial-gradient(circle at 28% 22%,#f8fdff,#d1edff 30%,#9ccdf2 66%,#82aedf);--planet-glow:#a4d9f599}
 .planet-anchor[data-color="mint"]{--planet-gradient:radial-gradient(circle at 27% 20%,#fbfff8,#d2f8e9 30%,#9be3d4 65%,#7dc2ce);--planet-glow:#a9eedc88}
