@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f6ff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="星球笔记">
+  <meta name="description" content="把每个念头变成一颗缓缓漂浮的星球。">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./bright.css">
+  <title>星球笔记</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-mark" aria-hidden="true"><span></span></div>
+      <div class="brand-copy">
+        <div class="eyebrow">属于你的微小宇宙</div>
+        <h1>星球笔记</h1>
+      </div>
+      <button class="icon-button" id="backupButton" type="button" aria-label="打开备份菜单" aria-expanded="false" title="备份与恢复">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      </button>
+      <div class="backup-menu" id="backupMenu" hidden>
+        <strong>备份与恢复</strong>
+        <p>笔记目前保存在当前设备。导出后可选择“存储到文件”，放进 iCloud 云盘。</p>
+        <button type="button" id="exportButton">导出备份文件</button>
+        <button type="button" id="importButton">从备份文件导入</button>
+      </div>
+      <input id="importFile" class="visually-hidden" type="file" accept=".json,application/json" aria-label="选择星球笔记备份文件">
+    </header>
+
+    <div class="universe-topline">
+      <div><span class="tiny-star">✦</span> <span id="planetCount">0 颗星球</span></div>
+      <span>向下探索你的宇宙</span>
+    </div>
+
+    <main class="universe-scroll" id="universeScroll" aria-label="我的星球笔记">
+      <div class="universe-field" id="universeField">
+        <div class="nebula nebula-one"></div>
+        <div class="nebula nebula-two"></div>
+        <div class="star-layer" id="starLayer" aria-hidden="true"></div>
+        <div class="planet-layer" id="planetLayer"></div>
+        <div class="empty-state" id="emptyState">
+          <div class="empty-orbit" aria-hidden="true"><div class="empty-planet"></div></div>
+          <p class="empty-kicker">宇宙还很安静</p>
+          <h2>从一个念头开始</h2>
+          <p class="empty-description">写下想法，它就会成为一颗<br>在这里缓缓漂浮的星球。</p>
+          <button id="emptyAddButton" class="empty-button" type="button">点亮第一颗星球</button>
+          <p class="install-hint">想放到主屏幕？请先添加，再开始记录。</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bottom-dock">
+      <p>每个念头，都有自己的轨道。</p>
+      <button class="add-button" id="addButton" type="button"><span aria-hidden="true">＋</span> 点亮新星球</button>
+    </footer>
+  </div>
+
+  <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+  <section class="editor-sheet" id="editorSheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-heading">
+      <div>
+        <p class="sheet-eyebrow">收集一颗小小的心事</p>
+        <h2 id="sheetTitle">点亮一颗星球</h2>
+      </div>
+      <button class="close-button" id="closeButton" type="button" aria-label="关闭">×</button>
+    </div>
+    <label class="field-label" for="noteInput">此刻，你想记住什么？</label>
+    <textarea id="noteInput" maxlength="500" placeholder="写下突然出现的灵感、想法或心情……"></textarea>
+    <div class="input-meta"><span>你的文字只保存在这台设备的浏览器里</span><span id="charCount">0 / 500</span></div>
+    <div class="color-heading">选择星球的颜色</div>
+    <div class="color-options" id="colorOptions" role="group" aria-label="星球颜色"></div>
+    <div class="sheet-actions">
+      <button class="delete-button" id="deleteButton" type="button" hidden>删除星球</button>
+      <button class="save-button" id="saveButton" type="button">让它漂浮起来</button>
+    </div>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+:root{color-scheme:light;background:#f7f6ff;color:#39446b}
+body{background:linear-gradient(130deg,#fff2fa,#ecf8ff 48%,#f4edff)}
+.app-shell{background:radial-gradient(ellipse at 8% 2%,#ffe2ef 0%,transparent 38%),radial-gradient(ellipse at 93% 18%,#d7f3ff 0%,transparent 43%),radial-gradient(ellipse at 60% 82%,#eadfff 0%,transparent 46%),#f7f6ff;box-shadow:0 0 70px #828bbb22}
+.brand-mark{background:radial-gradient(circle at 29% 25%,#fff8ff,#e5cffa 26%,#b6a3ea 65%,#8aa8df);box-shadow:inset -7px -9px 12px #8d90bd44,0 0 17px #d2b8f999}
+.brand-mark:after{border-color:#a490cda6}
+.eyebrow{color:#8d8cac}
+.brand-copy h1{color:#3f426e}
+.icon-button,.close-button{background:#ffffffad;border-color:#d5d4ef;color:#676795;box-shadow:0 5px 14px #b8b8df25}
+.universe-topline,.universe-topline>div{color:#8a91b3}
+.tiny-star{color:#f2a8a3}
+.universe-field{background-image:radial-gradient(circle at 8% 13%,#ffffff 0 2px,transparent 2.5px),radial-gradient(circle at 72% 29%,#b9beeb88 0 1.5px,transparent 2px),radial-gradient(circle at 39% 64%,#f0bdd899 0 1.5px,transparent 2px);background-size:171px 193px,251px 231px,307px 287px}
+.universe-field:before{background:linear-gradient(125deg,transparent 27%,#ffffff48 53%,transparent 75%)}
+.nebula-one{background:radial-gradient(circle,#f9c8db83,transparent 68%);opacity:.65}
+.nebula-two{background:radial-gradient(circle,#b8e5f89c,transparent 68%);opacity:.75}
+.star{background:#ffffff;box-shadow:0 0 0 2px #ffffff70,0 0 7px #c3b5e6;opacity:var(--opacity)}
+.star.big{width:3px;height:3px;background:#f7afd4;box-shadow:0 0 0 2px #fff,0 0 10px #ebb6e2}
+.planet-ring{border-color:#ffffffc4;border-left-color:#ffffff75;border-bottom-color:#898cca55;box-shadow:0 0 8px #ffffffb8}
+.planet{color:#38486a;box-shadow:inset -16px -18px 27px #6175ad38,inset 8px 10px 17px #ffffffa8,0 13px 21px #929bc74a,0 0 30px var(--planet-glow)}
+.planet:before{background:radial-gradient(ellipse at 26% 20%,#ffffffb8,transparent 30%),radial-gradient(ellipse at 77% 73%,#7792c42a,transparent 45%)}
+.planet:after{background:#ffffff52}
+.planet-text{text-shadow:0 1px 5px #ffffffa9}
+.planet-date{color:#4f6085;opacity:.82}
+.planet-anchor[data-color="violet"]{--planet-gradient:radial-gradient(circle at 29% 22%,#fff8ff,#e6d9ff 29%,#c4b6f2 67%,#a4a7db);--planet-glow:#bdb1eb78}
+.planet-anchor[data-color="blue"]{--planet-gradient:radial-gradient(circle at 28% 22%,#f8fdff,#d1edff 30%,#9ccdf2 66%,#82aedf);--planet-glow:#a4d9f599}
+.planet-anchor[data-color="mint"]{--planet-gradient:radial-gradient(circle at 27% 20%,#fbfff8,#d2f8e9 30%,#9be3d4 65%,#7dc2ce);--planet-glow:#a9eedc88}
+.planet-anchor[data-color="peach"]{--planet-gradient:radial-gradient(circle at 29% 20%,#fffaf1,#ffe4d1 28%,#f7bdbb 65%,#e4a8c2);--planet-glow:#fac6c38c}
+.planet-anchor[data-color="gold"]{--planet-gradient:radial-gradient(circle at 27% 20%,#fffdf0,#ffedbd 30%,#f7d597 65%,#ecb5ac);--planet-glow:#ffe3ab99}
+.planet-anchor[data-color="rose"]{--planet-gradient:radial-gradient(circle at 26% 19%,#fffaff,#f9dded 30%,#e9b9d8 66%,#cba5d3);--planet-glow:#f5c5e68c}
+.empty-orbit:before{border-color:#aaa4de86}
+.empty-orbit:after{border-color:#c3bce872}
+.empty-planet{position:relative;background:radial-gradient(circle at 25% 19%,#fffaff,#e7d5fa 28%,#c1afee 64%,#a1b3e3);box-shadow:inset -12px -13px 22px #8798c166,0 0 34px #cbbbfaa0}
+.empty-planet:before{content:"•  •";position:absolute;left:0;right:0;top:42%;text-align:center;color:#6c6b9d;font-size:19px;font-weight:800;letter-spacing:8px;padding-left:8px}
+.empty-planet:after{content:"⌣";position:absolute;left:0;right:0;top:51%;text-align:center;color:#6c6b9d;font-size:27px;line-height:1}
+.empty-kicker{color:#9c8ab9}
+.empty-state h2{color:#454777}
+.empty-description{color:#8a92ad}
+.empty-button{background:#ffffff9e;border-color:#d8c7f1;color:#70609f;box-shadow:0 6px 15px #c4b9e042}
+.install-hint{margin:14px 0 0;color:#9d9eb7;font-size:11px}
+.bottom-dock{background:linear-gradient(#f9f8ffae,#f9f8fff5 28%);border-top:1px solid #d8d7ef8a}
+.bottom-dock p{color:#969ab2}
+.add-button{background:linear-gradient(110deg,#edc9f6,#b9d9ff);color:#4d4a79;box-shadow:0 9px 22px #b4b7df6e}
+.sheet-backdrop{background:#686a9d66}
+.editor-sheet{background:linear-gradient(155deg,#fff9fe,#f5f9ff 56%,#f1f1ff);border-color:#d9d8f0;box-shadow:0 -22px 60px #7d81ac4d}
+.sheet-handle{background:#c8c7db}
+.sheet-eyebrow{color:#a49bc0}
+.sheet-heading h2,.field-label,.color-heading{color:#4b4f79}
+textarea{background:#fff;border-color:#dcdcf0;color:#3f466c}
+textarea::placeholder{color:#a5aac2}
+textarea:focus{border-color:#b69ce7;box-shadow:0 0 0 3px #bbabe941}
+.input-meta{color:#9299b5}
+.color-option{box-shadow:inset -5px -6px 8px #7f8abb4a,0 4px 10px #8e92b044}
+.color-option.selected{outline-color:#9998d1}
+.color-option.selected:after{color:#54597c;text-shadow:0 1px 4px #fff}
+.delete-button{color:#d0788f}
+.save-button{background:linear-gradient(110deg,#edc9f6,#b9d9ff);color:#4d4a79}
+.backup-menu{background:#fffafd;border-color:#e3dced;box-shadow:0 18px 40px #8d90b34f}
+.backup-menu strong{color:#515477}
+.backup-menu p{color:#8e95af}
+.backup-menu button{color:#555c82;border-top-color:#e9e6f1}
+.backup-menu button:hover{background:#f4effb}
+.toast{background:#fff;color:#5d578b;box-shadow:0 9px 25px #9ea0bf66}
